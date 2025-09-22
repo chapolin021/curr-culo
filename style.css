@@ -1,0 +1,104 @@
+@charset "UTF-8";
+
+body{
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+main{
+    background-color: white;
+    max-width: 700px;
+    height: 866px;
+    
+    margin: -20px auto;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px 5px rgb(213, 226, 236);
+}
+
+nav{
+    background-color: blue;
+    max-width: 800px;
+    min-height: 30px;
+    padding: 10px;
+    margin: 0 auto;
+    margin-top: 40px;
+    box-shadow: 1px 1px 1px black;
+}
+
+main .principal{
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    color:black;
+    font-size: 35px;
+    margin: 20px;
+    padding: 20px;
+    padding-top: 42px;
+}
+
+main #text{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    font-size: 30px;
+    font-weight: 100;
+    color: #a1a2a3;
+    text-transform: uppercase;
+}
+
+main ul{
+    margin: 20px;
+}
+
+main .alinhamento{
+    margin: 20px;
+    font-size: 18px;
+    font-weight: lighter;
+    margin-left: 50px;
+}
+
+main p{
+    margin: 20px;
+    font-size: 16px;
+    font-weight: lighter;
+    color: #8b8888;
+    margin-left: 50px;
+    text-align: justify;
+}
+
+
+main p.color{
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+a{
+    text-decoration: none;
+    color: #949596;
+    font-weight: normal;
+}
+
+main li{
+    font-weight: 500;
+    font-size: 16px;
+}
+
+li.num::before {
+    color: lightgray
+
+}
+
+.primeira > .linha{
+    margin-left: 0;
+}
+
+.segunda > .linha{
+    margin-left: 0px;
+}
+
+hr{
+    border-color: rgb(169, 196, 255);
+    max-width: 650px;
+}
+
+
